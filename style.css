@@ -1,0 +1,498 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Navigation */
+nav {
+    width: 100%;
+    min-height: 40px;
+    background-color: rgba(212, 212, 212, 0.829);
+    display: flex;
+    justify-content: space-around;
+    align-items: stretch;
+}
+
+nav > a {
+    text-decoration: none;
+    color: black;
+    padding: 10px 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+}
+
+nav > a:hover {
+    background-color: rgb(77, 75, 75);
+    color: white;
+}
+
+/* Main Container */
+
+.container {
+    width: 100%;
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 0 10px;
+}
+
+.head {
+    margin-top: 50px;
+    text-align: left;
+}
+
+/* Iframe */
+
+.if {
+    width: 100%;
+    height: 410px;
+    background-color: rgb(77, 75, 75);
+    margin-top: 30px;
+     
+}
+
+iframe {
+    width: 100%;
+    height: 95%;
+    border: none;
+    display: block;
+}
+
+.links {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 0px;
+}
+
+.links a {
+    text-decoration: none;
+    border: 1px solid white;
+    width: 15px;
+    height: 15px;
+}
+
+.links a:hover,
+.links a:active {
+    background-color: white;
+}
+
+/* Section Titles */
+
+.section-title {
+    border-bottom: 4px solid rgb(77, 75, 75);
+    padding-bottom: 10px;
+    display: block;
+    width: fit-content;
+    margin: 35px auto 0;
+    text-align: center;
+}
+
+/* Images */
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Offer Section */
+
+.offer {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 30px;
+}
+
+.one,
+.two,
+.three,
+.four {
+    width: calc(25% - 8px);
+    min-height: 110px;
+    height: auto;
+    padding: 8px;
+}
+.one > h3,
+.two> h3,
+.three> h3,
+.four> h3 {
+   margin: 5px;
+}
+.one {
+    background-color: rgb(219, 216, 216);
+    color: black;
+}
+
+.two {
+    background-color: rgb(160, 159, 159);
+    color: black;
+}
+
+.three {
+    background-color: rgb(77, 77, 77);
+    color: white;
+}
+
+.four {
+    background-color: rgb(17, 17, 17);
+    color: white;
+}
+
+/* Pricing */
+
+.price {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.price p {
+    margin-top: 10px;
+}
+
+.table {
+    display: flex;
+    margin-top: 30px;
+    justify-content: center;
+    gap: 10px;
+    transition: 300ms;
+}
+
+.table > div {
+    flex: 1;
+    min-width: 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td,
+th {
+    border: 1px solid gray;
+    padding: 10px 8px;
+    text-align: center;
+}
+
+th {
+    color: white;
+    padding: 20px 8px;
+}
+
+.thl {
+    background-color: rgb(109, 107, 107);
+}
+
+.thb {
+    background-color: rgb(31, 30, 30);
+}
+
+.plan-price {
+    padding: 20px 5px;
+}
+
+.plan-price p {
+    font-size: smaller;
+}
+
+.signup {
+    background-color: rgb(207, 201, 201);
+}
+
+button {
+    border: none;
+    background-color: green;
+    color: white;
+    padding: 10px 15px;
+    margin: 10px;
+    cursor: pointer;
+}
+
+.shadow:hover {
+    box-shadow: 0px 1px 15px 9px rgba(0, 0, 0, 0.35);
+}
+
+/* Who We Are */
+
+.who {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.who > div {
+    flex: 1;
+    min-width: 0;
+}
+
+.who table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.who td {
+    padding: 0;
+    text-align: left;
+}
+
+.who img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+.person-info {
+    padding: 10px !important;
+}
+
+.person-info h4 {
+    padding: 5px 0;
+}
+
+.job {
+    font-size: smaller;
+    padding: 3px 0;
+}
+
+.description {
+    margin-bottom: 10px;
+}
+
+.who td a {
+    display: block;
+    text-decoration: none;
+    color: black;
+    background-color: rgb(212, 210, 210);
+    padding: 8px;
+    text-align: center;
+}
+
+.who td a:hover {
+    background-color: rgb(170, 170, 170);
+}
+
+/* Contact Form */
+
+.info {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    margin: 20px auto;
+}
+
+.info label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.info input,
+.info textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    font-family: inherit;
+    border: 1px solid gray;
+}
+
+.info textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.send {
+    width: 100%;
+    background-color: black;
+    color: white;
+    border: none;
+    margin: 5px 0;
+}
+
+/* Footer */
+
+footer {
+    min-height: 200px;
+    background-color: rgba(212, 212, 212, 0.829);
+    text-align: center;
+    padding: 20px;
+}
+
+.top {
+    display: inline-block;
+    margin-top: 10px;
+    color: white;
+    background-color: black;
+    text-decoration: none;
+    padding: 8px 20px;
+}
+
+.squer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+    gap: 5px;
+}
+
+.squer > div {
+    border: 1px solid black;
+    width: 15px;
+    height: 15px;
+}
+
+.powered {
+    margin-top: 20px;
+    font-size: x-small;
+}
+
+/* Animations */
+
+.pic1,
+.pic2,
+.pic3 {
+    background-color: white;
+    position: absolute;
+    bottom: 50px;
+    padding: 5px 10px;
+    animation-duration: 0.3s;
+    animation-fill-mode: forwards;
+}
+
+.pic1 {
+    left: 30px;
+    animation-name: up;
+}
+
+.pic2 {
+    left: 270px;
+    animation-name: upone;
+}
+
+.pic3 {
+    right: 30px;
+    animation-name: uptwo;
+}
+
+@keyframes up {
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(-200px);
+    }
+}
+
+@keyframes upone {
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(-200px);
+    }
+}
+
+@keyframes uptwo {
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(-200px);
+    }
+}
+
+/* Tablet */
+
+@media screen and (max-width: 768px) {
+
+    .one,
+    .two,
+    .three,
+    .four {
+        width: calc(50% - 5px);
+    }
+
+    .who {
+        gap: 10px;
+    }
+
+    .who img {
+        height: 200px;
+    }
+}
+
+/* Mobile */
+
+@media screen and (max-width: 480px) {
+
+    nav {
+        flex-wrap: wrap;
+    }
+
+    nav > a {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    .head {
+        margin-top: 30px;
+    }
+
+    .if {
+        height: auto;
+        padding-bottom: 5px;
+    }
+
+    iframe {
+        height: 250px;
+    }
+
+    .one,
+    .two,
+    .three,
+    .four {
+        width: 100%;
+    }
+
+    .table {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .table > div {
+        width: 100%;
+    }
+
+    .who {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .who > div {
+        width: 100%;
+    }
+
+    .who img {
+        height: 250px;
+    }
+
+    .info {
+        width: 100%;
+    }
+
+    footer {
+        width: 100%;
+    }
+}
